@@ -27,7 +27,7 @@
     "mongodb": "^3.6.3",
     "morgan": "~1.9.1",
     "socket.io": "^3.0.4",
-    "twilio": "^3.53.0",
+    "twilio": "^4.0.0",
     "xlsx": "^0.16.9"
   },
   "devDependencies": {
